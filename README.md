@@ -25,7 +25,8 @@ long to fit scroll horizontally.
 
 The rotation runs from 8 am to 6 pm Mountain Time. From 6 pm to 11 pm the panel
 shows only a dimmed clock (no art or title bar, even if a track starts), and
-from 11 pm to 8 am it is dark. The Pi itself stays on, so this saves the LEDs'
+from 11 pm to 8 am it is dark. It is also dark from Friday at 6 pm until
+Monday at 8 am. The Pi itself stays on, so this saves the LEDs'
 power, not the Pi's.
 - A track with no art (e.g. after joining mid-track) shows a "text card": the
   title/artist bar on black, in the art slide's place.

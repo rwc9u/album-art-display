@@ -55,7 +55,8 @@ clocks and the HTTP call; nothing else is mocked. On the Pi, verify by watching
   the day; see `quiet_hours.rb`.
 - `quiet_hours.rb` — pure. Maps the wall-clock hour to `:full` (08:00–18:00),
   `:dim` (the time slide only, at `EVENING_BRIGHTNESS`, until 23:00) or `:off`
-  (a black frame until 08:00). `Display` checks it before consulting the
+  (a black frame until 08:00, and from Friday 18:00 until Monday 08:00).
+  `Display` checks it before consulting the
   scheduler, so a new cover or title bar never shows outside the day. The matrix
   stays open while off: root is gone, so it could not be reopened at 08:00.
 - `weather.rb` — pure. Env settings, Open-Meteo request/parse, WMO code →
